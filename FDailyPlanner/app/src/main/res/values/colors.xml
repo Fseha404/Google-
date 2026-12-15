@@ -1,0 +1,8 @@
+<resources>
+    <color name="brand">#FF2E7D6B</color>
+    <color name="brand_dark">#FF1E5A4C</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="widget_bg">#F2FFFFFF</color>
+    <color name="widget_text">#FF1C1B1F</color>
+    <color name="widget_subtext">#FF5F6368</color>
+</resources>
