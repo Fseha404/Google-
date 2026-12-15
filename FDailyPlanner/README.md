@@ -35,9 +35,6 @@ Requires JDK 17+ and the Android SDK (platform 35).
 
 A prebuilt APK (signed with a debug key, for testing only) is in `apk/FDailyPlanner-1.0.apk`.
 
-```text
-```
-
 ## Project layout
 
 ```
